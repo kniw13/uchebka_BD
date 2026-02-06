@@ -1,0 +1,944 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|c:\\users\\user\\desktop\\visual projects\\blagofond\\blagofond\\pages\\coordinatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\coordinatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|c:\\users\\user\\desktop\\visual projects\\blagofond\\blagofond\\pages\\coordinatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\coordinatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\voitipage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\voitipage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\voitipage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\voitipage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\assisttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\assisttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\assistancrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\assistancrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\programcoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\programcoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\assistanceprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\assistanceprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\profileregistration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\profileregistration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\profileregistration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\profileregistration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\userlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\userlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|c:\\users\\user\\desktop\\visual projects\\blagofond\\blagofond\\pages\\userpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\userpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\donationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\donationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\GuestPage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:BlagoFond\\Pages\\GuestPage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\userpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\userpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\donationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\donationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\donationassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\donationassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\participationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\participationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\eventparticipation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\eventparticipation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\eventstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\eventstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\eventtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\eventtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\providedassistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\providedassistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\requeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\requeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\urgencylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\urgencylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\userdisplayitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\userdisplayitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\userstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\userstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\volunteer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\volunteer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\beneficiarycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\beneficiarycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\beneficiaryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\beneficiaryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\userprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\userprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\bin\\Debug\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlagoFond\\bin\\Debug\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BlagoFond||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\blagofond\\models\\beneficiarycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917EEA2C-5687-4A12-A6AF-7D5F8CBCF076}|BlagoFond\\BlagoFond.csproj|solutionrelative:blagofond\\models\\beneficiarycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1098,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\User.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:33:18.78Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "coordinatorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\coordinatorPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\coordinatorPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\coordinatorPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\coordinatorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T11:59:05.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VoitiPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\VoitiPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\VoitiPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\VoitiPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\VoitiPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T11:18:18.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "coordinatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\coordinatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\coordinatorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\coordinatorPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\coordinatorPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T12:10:49.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssistType.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistType.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\AssistType.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistType.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\AssistType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:25:57.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssistancRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistancRequest.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\AssistancRequest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistancRequest.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\AssistancRequest.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:37:47.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VoitiPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\VoitiPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\VoitiPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\VoitiPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\VoitiPage.xaml.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwGAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T11:43:15.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssistanceProgram.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistanceProgram.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\AssistanceProgram.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\AssistanceProgram.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\AssistanceProgram.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:36:39.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\EditPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\EditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\EditPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\EditPage.xaml.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAswMQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:08:36.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T11:53:49.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProgramCoordinator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ProgramCoordinator.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\ProgramCoordinator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ProgramCoordinator.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\ProgramCoordinator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:37:12.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfileRegistration.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\ProfileRegistration.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\ProfileRegistration.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\ProfileRegistration.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\ProfileRegistration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T08:20:34.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProfileRegistration.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\ProfileRegistration.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\ProfileRegistration.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\ProfileRegistration.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\ProfileRegistration.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:36:16.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegistrationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\RegistrationPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\RegistrationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\RegistrationPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\RegistrationPage.xaml.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwHIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:44:32.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:55:17.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserListPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\UserListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserListPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\UserListPage.xaml.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAUwKkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:47:44.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserListPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\UserListPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserListPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\UserListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T08:42:09.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserPage.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\UserPage.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserPage.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\Pages\\UserPage.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwG4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:53:08.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DonationStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationStatus.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\DonationStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationStatus.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\DonationStatus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:26:56.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Donation.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Donation.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\Donation.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Donation.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\Donation.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:55:32.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UrgencyLevel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UrgencyLevel.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\UrgencyLevel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UrgencyLevel.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\UrgencyLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:30:53.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserDisplayItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserDisplayItem.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\UserDisplayItem.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserDisplayItem.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\UserDisplayItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T09:18:26.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserStatus.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\UserStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserStatus.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\UserStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:24:55.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Volunteer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Volunteer.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\Volunteer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Volunteer.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\Volunteer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:40:46.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BeneficiaryContact.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryContact.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\BeneficiaryContact.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryContact.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\BeneficiaryContact.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:35:21.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GuestPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\GuestPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\GuestPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\GuestPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\GuestPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T11:18:04.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\UserPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\UserPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\UserPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T07:29:31.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\bin\\Debug\\appsettings.json",
+              "RelativeDocumentMoniker": "BlagoFond\\bin\\Debug\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\bin\\Debug\\appsettings.json",
+              "RelativeToolTip": "BlagoFond\\bin\\Debug\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:03:57.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "BlagoFond\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwFIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:53:34.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DonationType.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationType.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\DonationType.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationType.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\DonationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:27:21.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BeneficiaryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryAddress.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\BeneficiaryAddress.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryAddress.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\BeneficiaryAddress.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:35:43.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Beneficiary.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\Beneficiary.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:34:52.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T11:50:07.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T07:29:54.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\EditPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\EditPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\EditPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\EditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T08:45:53.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DonationAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationAssignment.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\DonationAssignment.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\DonationAssignment.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\DonationAssignment.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:38:34.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\PaymentMethod.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\PaymentMethod.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:28:28.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ParticipationStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ParticipationStatus.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\ParticipationStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ParticipationStatus.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\ParticipationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:32:42.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\Event.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\Event.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:41:10.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EventStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventStatus.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\EventStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventStatus.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\EventStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:32:08.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EventParticipation.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventParticipation.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\EventParticipation.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventParticipation.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\EventParticipation.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:41:45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EventType.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventType.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\EventType.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\EventType.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\EventType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:31:17.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProvidedAssistance.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ProvidedAssistance.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\ProvidedAssistance.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\ProvidedAssistance.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\ProvidedAssistance.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:39:22.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RequestStatus.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\RequestStatus.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\RequestStatus.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\RequestStatus.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\RequestStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:30:29.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RegistrationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\RegistrationPage.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\Pages\\RegistrationPage.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Pages\\RegistrationPage.xaml",
+              "RelativeToolTip": "BlagoFond\\Pages\\RegistrationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T11:19:00.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DBService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Service\\DBService.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Service\\DBService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Service\\DBService.cs",
+              "RelativeToolTip": "BlagoFond\\Service\\DBService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAwwCIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:10:08.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\App.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwBsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:07:22.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\App.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\App.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\App.xaml",
+              "RelativeToolTip": "BlagoFond\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T08:05:01.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserProfiles.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\UserProfiles.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserProfiles.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\UserProfiles.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:33:59.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserRoles.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\UserRoles.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:23:06.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "BlagoFond",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\BlagoFond.csproj",
+              "RelativeDocumentMoniker": "BlagoFond\\BlagoFond.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\BlagoFond.csproj",
+              "RelativeToolTip": "BlagoFond\\BlagoFond.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-03T10:38:56.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BlagoFond\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\MainWindow.xaml",
+              "RelativeToolTip": "BlagoFond\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T08:49:30.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BlagoFond\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAnwB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T11:15:10.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\.env",
+              "RelativeDocumentMoniker": "BlagoFond\\.env",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\.env",
+              "RelativeToolTip": "BlagoFond\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-03T10:53:17.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "BeneficiaryCategory.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryCategory.cs",
+              "RelativeDocumentMoniker": "BlagoFond\\Models\\BeneficiaryCategory.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual projects\\BlagoFond\\BlagoFond\\Models\\BeneficiaryCategory.cs",
+              "RelativeToolTip": "BlagoFond\\Models\\BeneficiaryCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:25:31.113Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

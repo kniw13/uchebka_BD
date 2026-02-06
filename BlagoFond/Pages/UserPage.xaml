@@ -1,0 +1,208 @@
+﻿<Page x:Class="BlagoFond.Pages.UserPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:BlagoFond.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="700" d:DesignWidth="1000"
+      Title="UserPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка -->
+        <Border Grid.Row="0" Background="LightGreen" Height="60">
+            <Grid>
+                <Label Content="Благотворительный фонд «Доброе сердце»"
+                       HorizontalContentAlignment="Center"
+                       VerticalContentAlignment="Center"
+                       FontSize="24"
+                       FontWeight="Bold"/>
+            </Grid>
+        </Border>
+
+        <!-- Основной контент -->
+        <Grid Grid.Row="1">
+            <Grid.Background>
+                <ImageBrush ImageSource="D:\Downloads\background.png" Stretch="UniformToFill"/>
+            </Grid.Background>
+
+            <!-- Полупрозрачный слой -->
+            <Rectangle Fill="#CCFFFFFF" RadiusX="5" RadiusY="5" Margin="20"/>
+
+            <Grid Margin="30">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="2*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Приветствие -->
+                <TextBlock Grid.Row="0" Grid.ColumnSpan="2" 
+                         x:Name="lb_Greetings" FontSize="24" FontWeight="Bold" 
+                         Margin="0,0,0,20" Foreground="#333333"/>
+
+                <!-- Информация о пользователе -->
+                <Border Grid.Row="1" Grid.Column="0" 
+                      Background="#E3F2FD" CornerRadius="5" Margin="0,0,10,20" Padding="15">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <TextBlock Text="Ваш профиль" FontSize="18" FontWeight="Bold" 
+                                 Margin="0,0,0,10" Foreground="#1976D2"/>
+
+                        <TextBlock Grid.Row="1" x:Name="tb_UserInfo" FontSize="14" 
+                                 Foreground="#333333" TextWrapping="Wrap"/>
+
+                        <TextBlock Grid.Row="2" x:Name="tb_DonationStats" FontSize="14" 
+                                 FontWeight="Bold" Margin="0,10,0,0" 
+                                 Foreground="#388E3C" TextWrapping="Wrap"/>
+                    </Grid>
+                </Border>
+
+                <!-- История пожертвований -->
+                <Border Grid.Row="1" Grid.RowSpan="2" Grid.Column="1" 
+                      Background="White" CornerRadius="5" 
+                      BorderBrush="#E0E0E0" BorderThickness="1" 
+                      Margin="10,0,0,20">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Заголовок истории -->
+                        <Border Grid.Row="0" Background="#1976D2" CornerRadius="5,5,0,0">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Text="Последние пожертвования" 
+                                         FontSize="18" FontWeight="Bold" 
+                                         Foreground="White" Margin="15,10"/>
+
+                                <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                    <Button x:Name="btnRefresh" Content="Обновить" 
+                                          Width="100" Height="30" Margin="5"
+                                          Background="#4CAF50" Foreground="White"
+                                          Click="btnRefresh_Click"/>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+
+                        <!-- Список пожертвований -->
+                        <ListView Grid.Row="1" x:Name="lvDonations" 
+                                ScrollViewer.VerticalScrollBarVisibility="Auto">
+                            <ListView.View>
+                                <GridView>
+                                    <GridViewColumn Header="№" Width="60" 
+                                                DisplayMemberBinding="{Binding DonationNumber}"/>
+
+                                    <GridViewColumn Header="Дата" Width="80" 
+                                                DisplayMemberBinding="{Binding DonationDate, StringFormat=\{0:dd.MM.yy\}}"/>
+
+                                    <GridViewColumn Header="Тип" Width="120" 
+                                                DisplayMemberBinding="{Binding DonationType}"/>
+
+                                    <GridViewColumn Header="Сумма" Width="100" 
+                                                DisplayMemberBinding="{Binding Amount, StringFormat=\{0:N2\} руб.}"/>
+
+                                    <GridViewColumn Header="Статус" Width="120">
+                                        <GridViewColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <TextBlock Text="{Binding Status}" 
+                                                         HorizontalAlignment="Center" 
+                                                         FontSize="11" FontWeight="Bold">
+                                                    <TextBlock.Style>
+                                                        <Style TargetType="TextBlock">
+                                                            <Setter Property="Foreground" Value="White"/>
+                                                            <Setter Property="Padding" Value="3,1"/>
+                                                            <Setter Property="Background" Value="#9E9E9E"/>
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding Status}" Value="Ожидание">
+                                                                    <Setter Property="Background" Value="#FFC107"/>
+                                                                </DataTrigger>
+                                                                <DataTrigger Binding="{Binding Status}" Value="Подтверждено">
+                                                                    <Setter Property="Background" Value="#4CAF50"/>
+                                                                </DataTrigger>
+                                                                <DataTrigger Binding="{Binding Status}" Value="Завершено">
+                                                                    <Setter Property="Background" Value="#2196F3"/>
+                                                                </DataTrigger>
+                                                                <DataTrigger Binding="{Binding Status}" Value="Отклонено">
+                                                                    <Setter Property="Background" Value="#F44336"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </TextBlock.Style>
+                                                </TextBlock>
+                                            </DataTemplate>
+                                        </GridViewColumn.CellTemplate>
+                                    </GridViewColumn>
+                                </GridView>
+                            </ListView.View>
+
+                            <!-- Стиль для строк -->
+                            <ListView.ItemContainerStyle>
+                                <Style TargetType="ListViewItem">
+                                    <Setter Property="FontSize" Value="12"/>
+                                    <Setter Property="Height" Value="30"/>
+                                    <Setter Property="Foreground" Value="#333333"/>
+                                    <Setter Property="BorderBrush" Value="#EEEEEE"/>
+                                    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#F5F5F5"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ListView.ItemContainerStyle>
+                        </ListView>
+
+                        <!-- Подсказка -->
+                        <Border Grid.Row="2" Background="#F5F5F5" BorderBrush="#E0E0E0" BorderThickness="0,1,0,0">
+                            <TextBlock Text="* Показаны последние 10 пожертвований" 
+                                     FontSize="11" FontStyle="Italic" 
+                                     Margin="10,5" Foreground="#666666"/>
+                        </Border>
+                    </Grid>
+                </Border>
+
+                <!-- Быстрые действия -->
+                <StackPanel Grid.Row="2" Grid.Column="0" 
+                          Orientation="Vertical" Margin="0,0,10,0">
+                    <TextBlock Text="Быстрые действия" FontSize="16" FontWeight="Bold" 
+                             Margin="0,0,0,10" Foreground="#333333"/>
+
+                    <Button Content="Выйти" Height="40" Margin="0,5" 
+                          Background="#F44336" Foreground="White" FontSize="14"
+                          Click="btnLogout_Click"/>
+                </StackPanel>
+
+                <!-- Информация о фонде -->
+                <Border Grid.Row="3" Grid.ColumnSpan="2" 
+                      Background="#FFF3E0" CornerRadius="5" Margin="0,20,0,0" Padding="15">
+                    <TextBlock Text="Благодарим вас за участие в благотворительности! Каждое ваше пожертвование помогает сделать мир лучше. Вместе мы можем больше!"
+                             FontSize="14" FontStyle="Italic" 
+                             TextWrapping="Wrap" TextAlignment="Center"
+                             Foreground="#E65100"/>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</Page>
